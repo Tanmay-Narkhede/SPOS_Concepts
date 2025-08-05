@@ -1,0 +1,26 @@
+/* OUTPUT
+C:\Users\91966\Desktop\5th sem\SPOS LAB\6th:~/AA$ javac CPUScheduling.java
+C:\Users\91966\Desktop\5th sem\SPOS LAB\6th:~/AA$ java CPUScheduling
+FCFS Scheduling:
+Process 1 completed at time 6
+Process 2 completed at time 14
+Process 3 completed at time 21
+Process 4 completed at time 24
+
+SJF Scheduling (Preemptive):
+Process 4 completed at time 3
+Process 1 completed at time 9
+Process 2 completed at time 17
+Process 3 completed at time 24
+
+Priority Scheduling (Non-Preemptive):
+Process 2 completed at time 14
+Process 1 completed at time 20
+Process 3 completed at time 27
+Process 4 completed at time 30
+
+Round Robin Scheduling:
+Process 1 completed at time 6
+Process 2 completed at time 14
+Process 3 completed at time 21
+Process 4 completed at time 24
